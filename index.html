@@ -1,21 +1,26 @@
 <!DOCTYPE html>
 <html lang="id">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ZIA SURVEY | Solusi Survey dan Pemetaan</title>
   <meta name="description" content="Jasa pengukuran tanah, survei topografi, pemetaan lahan, dan perencanaan teknis.">
-  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@400;500;700;800&display=swap"
+    rel="stylesheet">
   <link rel="stylesheet" href="css/output.css">
 </head>
+
 <body class="font-sans text-navy leading-relaxed">
 
   <!-- NAVBAR -->
   <header class="sticky top-0 z-10 flex h-[72px] items-center justify-between bg-white px-[5%]">
     <a href="#home" class="logo"><img src="assets/logo/logo.png" alt="ZIA SURVEY" class="h-11"></a>
     <button class="nav-toggle text-2xl md:hidden" aria-label="Buka menu" aria-expanded="false">&#9776;</button>
-    <nav class="nav-menu absolute inset-x-0 top-[72px] hidden flex-col gap-2 bg-white px-[5%] py-4 md:static md:flex md:flex-row md:gap-6 md:p-0">
-      <a href="#home" class="px-3.5 py-1.5 rounded text-sm font-bold aria-[current=true]:bg-gold" aria-current="true">HOME</a>
+    <nav
+      class="nav-menu absolute inset-x-0 top-[72px] hidden flex-col gap-2 bg-white px-[5%] py-4 md:static md:flex md:flex-row md:gap-6 md:p-0">
+      <a href="#home" class="px-3.5 py-1.5 rounded text-sm font-bold aria-[current=true]:bg-gold"
+        aria-current="true">HOME</a>
       <a href="#tentang" class="px-3.5 py-1.5 rounded text-sm font-bold aria-[current=true]:bg-gold">TENTANG KAMI</a>
       <a href="#layanan" class="px-3.5 py-1.5 rounded text-sm font-bold aria-[current=true]:bg-gold">LAYANAN</a>
       <a href="#kontak" class="px-3.5 py-1.5 rounded text-sm font-bold aria-[current=true]:bg-gold">KONTAK</a>
@@ -24,47 +29,85 @@
 
   <main>
     <!-- HERO -->
-    <section id="home" class="flex min-h-[560px] scroll-mt-[72px] items-center bg-navy bg-cover bg-center text-white bg-[linear-gradient(rgba(17,29,46,.65),rgba(17,29,46,.65)),url(../assets/images/hero.jpg)]">
+    <section id="home"
+      class="flex min-h-[360px] py-10 md:min-h-[560px] scroll-mt-[72px] items-center bg-navy bg-cover bg-center text-white bg-[linear-gradient(rgba(17,29,46,.65),rgba(17,29,46,.65)),url(../assets/images/hero.jpg)]">
       <div class="w-[90%] max-w-6xl mx-auto">
         <h1 class="text-4xl font-extrabold text-gold md:text-5xl">Solusi Survey Dan Pemetaan</h1>
-        <p class="mt-4 max-w-xl">Kami menyediakan layanan pengukuran dan pemetaan tanah secara profesional, akurat, dan terpercaya untuk mendukung kebutuhan pembangunan dan legalitas lahan Anda.</p>
-        <a href="#kontak" class="mt-5 inline-block rounded bg-gold px-7 py-3 font-extrabold text-navy transition hover:brightness-95">Hubungi Kami</a>
+        <p class="mt-4 max-w-xl">Kami menyediakan layanan pengukuran dan pemetaan tanah secara profesional, akurat, dan
+          terpercaya untuk mendukung kebutuhan pembangunan dan legalitas lahan Anda.</p>
+        <a href="#kontak"
+          class="mt-5 inline-block rounded bg-gold px-7 py-3 font-extrabold text-navy transition hover:brightness-95">Hubungi
+          Kami</a>
       </div>
     </section>
 
     <!-- TENTANG KAMI -->
     <section id="tentang" class="relative isolate scroll-mt-[72px] bg-navy text-white">
       <!-- Kolase foto -->
-      <div class="absolute inset-0 -z-10 grid grid-cols-2 grid-rows-2">
-        <img src="assets/images/tentang-1.jpg" alt="" class="h-full min-h-0 w-full object-cover">
-        <img src="assets/images/tentang-2.jpg" alt="" class="h-full min-h-0 w-full object-cover">
-        <img src="assets/images/tentang-3.jpg" alt="" class="col-span-2 h-full min-h-0 w-full object-cover">
+      <div class="absolute inset-0 -z-10 grid grid-rows-2 overflow-hidden md:grid-cols-2">
+        <div class="relative min-h-0 overflow-hidden">
+          <img src="assets/images/tentang-1.jpg" alt="" class="absolute inset-0 h-full w-full object-cover">
+        </div>
+        <div class="relative min-h-0 overflow-hidden">
+          <img src="assets/images/tentang-2.jpg" alt="" class="absolute inset-0 h-full w-full object-cover">
+        </div>
+        <div class="relative col-span-2 hidden min-h-0 overflow-hidden md:block">
+          <img src="assets/images/tentang-3.jpg" alt="" class="absolute inset-0 h-full w-full object-cover">
+        </div>
       </div>
-      <div class="absolute inset-0 -z-10 bg-black/65"></div>
+      <div class="absolute inset-0 -z-10 bg-black/70"></div>
 
-      <div class="mx-auto w-[90%] max-w-6xl py-20">
-        <div class="max-w-xl space-y-6">
-          <h2 class="text-3xl font-bold text-gold">Zia Survey</h2>
-          <p>Merupakan penyedia layanan profesional di bidang <em>Geomatics &amp; Civil Engineering</em> yang berfokus pada jasa pengukuran, survei lapangan, pemetaan, serta perencanaan teknis. Kami berkomitmen menghadirkan hasil pekerjaan yang akurat, terukur, dan dapat dipertanggungjawabkan melalui penerapan metode kerja yang tepat, pemanfaatan teknologi pengukuran, serta dukungan tenaga ahli yang kompeten di bidangnya.</p>
-          <p>Dengan mengutamakan ketelitian, kualitas, dan profesionalitas, kami hadir sebagai mitra dalam mendukung berbagai kebutuhan proyek, mulai dari tahap survei awal hingga pengolahan data dan penyusunan desain akhir.</p>
+      <!-- Teks informasi -->
+      <div class="mx-auto w-[90%] max-w-6xl pb-10 pt-24 text-sm md:pt-32 md:text-base">
+        <div class="max-w-xl space-y-5">
+          <h2 class="text-2xl font-bold text-gold md:text-3xl">Zia Survey</h2>
+          <p>Merupakan penyedia layanan profesional di bidang <em>Geomatics &amp; Civil Engineering</em> yang berfokus
+            pada jasa pengukuran, survei lapangan, pemetaan, serta perencanaan teknis. Kami berkomitmen menghadirkan
+            hasil pekerjaan yang akurat, terukur, dan dapat dipertanggungjawabkan melalui penerapan metode kerja yang
+            tepat, pemanfaatan teknologi pengukuran, serta dukungan tenaga ahli yang kompeten di bidangnya.</p>
+          <p>Dengan mengutamakan ketelitian, kualitas, dan profesionalitas, kami hadir sebagai mitra dalam mendukung
+            berbagai kebutuhan proyek, mulai dari tahap survei awal hingga pengolahan data dan penyusunan desain akhir.
+          </p>
           <div>
             <p>Kami menyediakan berbagai layanan teknis yang mencakup:</p>
             <ul class="list-disc pl-5">
-              <li><strong>Field Survey &amp; Final Design</strong> – Survei lapangan, pengolahan data, hingga penyusunan desain akhir.</li>
-              <li><strong>Topography Survey</strong> – Pengukuran dan pemetaan topografi, kontur, serta elevasi permukaan tanah.</li>
-              <li><strong>Structural Engineering</strong> – Perencanaan dan analisis struktur untuk kebutuhan konstruksi.</li>
-              <li><strong>Volumetric Survey</strong> – Pengukuran dan perhitungan volume tanah, galian, timbunan, serta material konstruksi.</li>
+              <li><strong>Field Survey &amp; Final Design</strong> – Survei lapangan, pengolahan data, hingga penyusunan
+                desain akhir.</li>
+              <li><strong>Topography Survey</strong> – Pengukuran dan pemetaan topografi, kontur, serta elevasi
+                permukaan tanah.</li>
+              <li><strong>Structural Engineering</strong> – Perencanaan dan analisis struktur untuk kebutuhan
+                konstruksi.</li>
+              <li><strong>Volumetric Survey</strong> – Pengukuran dan perhitungan volume tanah, galian, timbunan, serta
+                material konstruksi.</li>
             </ul>
           </div>
         </div>
+      </div>
 
-        <div class="mt-16 grid gap-6 md:grid-cols-3">
-          <div><h3 class="font-bold">✓ Tersertifikasi</h3><p class="text-sm">Standar KRK &amp; PBG resmi</p></div>
-          <div><h3 class="font-bold">◎ Akurasi Tinggi</h3><p class="text-sm">Total Station &amp; GNSS RTK</p></div>
-          <div><h3 class="font-bold">★ Tim Ahli</h3><p class="text-sm">Berpengalaman di lapangan</p></div>
+      <!-- Foto 3 (HP) dan keunggulan -->
+      <div class="relative">
+        <img src="assets/images/tentang-3.jpg" alt="Surveyor ZIA SURVEY menggunakan total station"
+          class="block h-auto w-full md:hidden">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/90 to-black/30 md:hidden"></div>
+
+        <div
+          class="absolute inset-x-0 bottom-0 grid grid-cols-3 gap-2 p-3 md:static md:mx-auto md:w-[90%] md:max-w-6xl md:gap-6 md:px-0 md:pb-8 md:pt-24">
+          <div>
+            <h3 class="text-xs font-bold md:text-base">✓ Tersertifikasi</h3>
+            <p class="text-[11px] leading-snug md:text-sm">Standar KRK &amp; PBG resmi</p>
+          </div>
+          <div>
+            <h3 class="text-xs font-bold md:text-base">◎ Akurasi Tinggi</h3>
+            <p class="text-[11px] leading-snug md:text-sm">Total Station &amp; GNSS RTK</p>
+          </div>
+          <div>
+            <h3 class="text-xs font-bold md:text-base">★ Tim Ahli</h3>
+            <p class="text-[11px] leading-snug md:text-sm">Berpengalaman di lapangan</p>
+          </div>
         </div>
       </div>
     </section>
+    
 
     <!-- LAYANAN -->
     <section id="layanan" class="scroll-mt-[72px] bg-light py-20">
@@ -72,25 +115,34 @@
         <h2 class="mb-3 text-3xl font-bold">Professional Geomatics &amp; Civil Engineering Services</h2>
         <p><em>Precision in every point</em></p>
         <div class="mt-8 grid gap-7 md:grid-cols-2">
-          <article class="overflow-hidden rounded-lg border border-slate-200 bg-white pb-4 transition hover:-translate-y-1 hover:shadow-lg">
-            <img src="assets/images/layanan-field-survey.jpg" alt="Survei lapangan" class="aspect-[5/2] w-full object-cover">
+          <article
+            class="overflow-hidden rounded-lg border border-slate-200 bg-white pb-4 transition hover:-translate-y-1 hover:shadow-lg">
+            <img src="assets/images/layanan-field-survey.jpg" alt="Survei lapangan"
+              class="aspect-[5/2] w-full object-cover">
             <h3 class="mt-3 px-5 text-lg font-bold">Field Survey &rarr; Final Design</h3>
             <p class="mt-2 px-5">Layanan survei lapangan hingga proses pengolahan data dan pembuatan desain akhir.</p>
           </article>
-          <article class="overflow-hidden rounded-lg border border-slate-200 bg-white pb-4 transition hover:-translate-y-1 hover:shadow-lg">
-            <img src="assets/images/layanan-topography.jpg" alt="Pengukuran topografi" class="aspect-[5/2] w-full object-cover">
+          <article
+            class="overflow-hidden rounded-lg border border-slate-200 bg-white pb-4 transition hover:-translate-y-1 hover:shadow-lg">
+            <img src="assets/images/layanan-topography.jpg" alt="Pengukuran topografi"
+              class="aspect-[5/2] w-full object-cover">
             <h3 class="mt-3 px-5 text-lg font-bold">Topography</h3>
             <p class="mt-2 px-5">Jasa pengukuran topografi, pemetaan kontur, elevasi, dan kondisi permukaan tanah.</p>
           </article>
-          <article class="overflow-hidden rounded-lg border border-slate-200 bg-white pb-4 transition hover:-translate-y-1 hover:shadow-lg">
-            <img src="assets/images/layanan-structural.jpg" alt="Pekerjaan struktur" class="aspect-[5/2] w-full object-cover">
+          <article
+            class="overflow-hidden rounded-lg border border-slate-200 bg-white pb-4 transition hover:-translate-y-1 hover:shadow-lg">
+            <img src="assets/images/layanan-structural.jpg" alt="Pekerjaan struktur"
+              class="aspect-[5/2] w-full object-cover">
             <h3 class="mt-3 px-5 text-lg font-bold">Structural</h3>
             <p class="mt-2 px-5">Layanan perencanaan dan analisis struktur dalam bidang teknik sipil.</p>
           </article>
-          <article class="overflow-hidden rounded-lg border border-slate-200 bg-white pb-4 transition hover:-translate-y-1 hover:shadow-lg">
-            <img src="assets/images/layanan-volumetric.jpg" alt="Pengukuran volume" class="aspect-[5/2] w-full object-cover">
+          <article
+            class="overflow-hidden rounded-lg border border-slate-200 bg-white pb-4 transition hover:-translate-y-1 hover:shadow-lg">
+            <img src="assets/images/layanan-volumetric.jpg" alt="Pengukuran volume"
+              class="aspect-[5/2] w-full object-cover">
             <h3 class="mt-3 px-5 text-lg font-bold">Volumetric</h3>
-            <p class="mt-2 px-5">Jasa pengukuran dan perhitungan volume tanah, galian, timbunan, dan material konstruksi.</p>
+            <p class="mt-2 px-5">Jasa pengukuran dan perhitungan volume tanah, galian, timbunan, dan material
+              konstruksi.</p>
           </article>
         </div>
       </div>
@@ -98,17 +150,23 @@
 
     <!-- KONTAK -->
     <section id="kontak" class="grid scroll-mt-[72px] md:grid-cols-3">
-      <div class="content-center min-h-[450px] bg-navy bg-cover bg-center px-[8%] py-20 text-white md:col-span-2 bg-[linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),url(../assets/images/kontak.jpg)]">
+      <div
+        class="content-center min-h-[450px] bg-navy bg-cover bg-center px-[8%] py-20 text-white md:col-span-2 bg-[linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),url(../assets/images/kontak.jpg)]">
         <h2 class="mb-4 border-l-4 border-gold pl-3 text-4xl font-bold md:text-5xl">Kontak Kami</h2>
-        <p>Siap membantu kebutuhan pengukuran dan pemetaan lahan Anda di Bandung dan sekitarnya. Hubungi tim kami untuk penjadwalan survei atau konsultasi gratis.</p>
-        <a class="mt-5 inline-block rounded bg-gold px-7 py-3 font-extrabold text-navy transition hover:brightness-95" href="https://wa.me/6282253119406" target="_blank" rel="noopener">Hubungi Kami</a>
+        <p>Siap membantu kebutuhan pengukuran dan pemetaan lahan Anda di Bandung dan sekitarnya. Hubungi tim kami untuk
+          penjadwalan survei atau konsultasi gratis.</p>
+        <a class="mt-5 inline-block rounded bg-gold px-7 py-3 font-extrabold text-navy transition hover:brightness-95"
+          href="https://wa.me/6282253119406" target="_blank" rel="noopener">Hubungi Kami</a>
       </div>
       <aside class="space-y-4 break-words bg-gold px-7 py-10">
         <h3 class="text-3xl font-bold">Informasi Kontak</h3>
         <p>WhatsApp<br><a class="font-bold underline" href="tel:+6282253119406">+62 822-5311-9406</a></p>
-        <p>Email<br><a class="font-bold underline" href="mailto:ziyasurvey2021@gmail.com">ziyasurvey2021@gmail.com</a></p>
-        <p>Alamat<br>Jl. Gunung Kalimutu No.59, Bojong Koneng, Kec. Babakan Madang, Kabupaten Bogor, Jawa Barat 16810</p>
-        <iframe class="h-52 w-full" title="Peta lokasi" loading="lazy" src="https://www.google.com/maps?q=Jl.+Gunung+Kalimutu+No.59+Bojong+Koneng+Babakan+Madang+Bogor&output=embed"></iframe>
+        <p>Email<br><a class="font-bold underline" href="mailto:ziyasurvey2021@gmail.com">ziyasurvey2021@gmail.com</a>
+        </p>
+        <p>Alamat<br>Jl. Gunung Kalimutu No.59, Bojong Koneng, Kec. Babakan Madang, Kabupaten Bogor, Jawa Barat 16810
+        </p>
+        <iframe class="h-52 w-full" title="Peta lokasi" loading="lazy"
+          src="https://www.google.com/maps?q=Jl.+Gunung+Kalimutu+No.59+Bojong+Koneng+Babakan+Madang+Bogor&output=embed"></iframe>
       </aside>
     </section>
   </main>
@@ -118,7 +176,8 @@
     <div class="w-[90%] max-w-6xl mx-auto grid gap-8 md:grid-cols-[2fr_1fr_2fr]">
       <div>
         <h3 class="text-base font-bold">ZIA <span class="text-gold">SURVEY</span></h3>
-        <p>Penyedia jasa pengukuran tanah, survei topografi, pemetaan lahan, dan konsultasi teknis pertanahan tersertifikasi untuk wilayah Bandung dan Jawa Barat.</p>
+        <p>Penyedia jasa pengukuran tanah, survei topografi, pemetaan lahan, dan konsultasi teknis pertanahan
+          tersertifikasi untuk wilayah Bandung dan Jawa Barat.</p>
       </div>
       <div>
         <h4 class="font-bold">Navigasi</h4>
@@ -129,12 +188,15 @@
       </div>
       <div>
         <h4 class="font-bold">Informasi Kontak</h4>
-        <p>WhatsApp: +62 822-5311-9406<br>Email: ziyasurvey2021@gmail.com<br>Jl. Gunung Kalimutu No.59, Bojong Koneng, Kec. Babakan Madang, Kabupaten Bogor, Jawa Barat 16810</p>
+        <p>WhatsApp: +62 822-5311-9406<br>Email: ziyasurvey2021@gmail.com<br>Jl. Gunung Kalimutu No.59, Bojong Koneng,
+          Kec. Babakan Madang, Kabupaten Bogor, Jawa Barat 16810</p>
       </div>
     </div>
-    <p class="w-[90%] max-w-6xl mx-auto mt-7 border-t border-white/20 pt-4">&copy; 2026 ZIA SURVEY. Seluruh Hak Cipta Dilindungi.</p>
+    <p class="w-[90%] max-w-6xl mx-auto mt-7 border-t border-white/20 pt-4">&copy; 2026 ZIA SURVEY. Seluruh Hak Cipta
+      Dilindungi.</p>
   </footer>
 
   <script src="js/script.js"></script>
 </body>
+
 </html>
