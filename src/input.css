@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #111D2E;
+  --color-light: #F5F5F5;
+  --color-gold: #FBC522;
+  --font-sans: "Red Hat Display", sans-serif;
+}
+
+html { scroll-behavior: smooth; }
